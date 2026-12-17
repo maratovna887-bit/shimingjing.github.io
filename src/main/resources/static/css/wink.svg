@@ -1,0 +1,152 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" fill="none" class="w-full h-full animate-ollie-float" role="img" aria-label="Ollie the lavender octopus mascot for Ollingo holding a teacher&#x27;s pointer and a small English textbook"><defs><radialGradient id="ollieHeadGrad" cx="38%" cy="28%" r="68%" fx="34%" fy="24%"><stop offset="0%" stop-color="#EADFFF"></stop><stop offset="48%" stop-color="#C8ACF7"></stop><stop offset="100%" stop-color="#A682E6"></stop></radialGradient><linearGradient id="ollieTentacleGrad" x1="20%" y1="0%" x2="80%" y2="100%"><stop offset="0%" stop-color="#CBB1F8"></stop><stop offset="100%" stop-color="#A17DE2"></stop></linearGradient><linearGradient id="ollieBackTentacleGrad" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#B392EC"></stop><stop offset="100%" stop-color="#8E69D1"></stop></linearGradient><linearGradient id="ollieUndersideGrad" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#FFEBF2"></stop><stop offset="100%" stop-color="#F9D0E2"></stop></linearGradient><linearGradient id="ollieIrisGrad" x1="30%" y1="0%" x2="70%" y2="100%"><stop offset="0%" stop-color="#2A1942"></stop><stop offset="62%" stop-color="#462A6E"></stop><stop offset="100%" stop-color="#724BA8"></stop></linearGradient><linearGradient id="ollieBowGrad" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#FFC8DA"></stop><stop offset="55%" stop-color="#FFA9C6"></stop><stop offset="100%" stop-color="#F18CAE"></stop></linearGradient><linearGradient id="olliePointerGrad" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#FCE7C8"></stop><stop offset="55%" stop-color="#F0C794"></stop><stop offset="100%" stop-color="#DFAD72"></stop></linearGradient><linearGradient id="ollieBookCoverGrad" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#C8ECFF"></stop><stop offset="55%" stop-color="#A6D9F7"></stop><stop offset="100%" stop-color="#88C3EA"></stop></linearGradient><linearGradient id="olliePagesGrad" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#FFFDF7"></stop><stop offset="100%" stop-color="#F5E8D3"></stop></linearGradient></defs><g id="ollie-back-tentacles" style="opacity:1;transition:opacity 180ms ease"><path d="M 384 574
+             C 320 598, 250 644, 238 706
+             C 226 762, 266 798, 306 782
+             C 334 770, 336 734, 314 722
+             C 318 692, 356 654, 418 634 Z" fill="url(#ollieBackTentacleGrad)" stroke="#4F356B" stroke-width="8.5" stroke-linecap="round" stroke-linejoin="round"></path><path d="M 314 722 C 294 712, 282 728, 294 742" stroke="#4F356B" stroke-width="7" stroke-linecap="round"></path><ellipse cx="264" cy="744" rx="10" ry="7" transform="rotate(-24 264 744)" fill="#F9D5E5" stroke="#4F356B" stroke-width="4"></ellipse><ellipse cx="290" cy="762" rx="8.5" ry="6" transform="rotate(-5 290 762)" fill="#F9D5E5" stroke="#4F356B" stroke-width="4"></ellipse><path d="M 604 578
+             C 668 602, 736 648, 746 710
+             C 754 764, 714 798, 676 782
+             C 648 770, 646 734, 668 722
+             C 664 692, 628 654, 570 634 Z" fill="url(#ollieBackTentacleGrad)" stroke="#4F356B" stroke-width="8.5" stroke-linecap="round" stroke-linejoin="round"></path><path d="M 668 722 C 688 712, 700 728, 688 742" stroke="#4F356B" stroke-width="7" stroke-linecap="round"></path><ellipse cx="718" cy="744" rx="9.5" ry="6.5" transform="rotate(24 718 744)" fill="#F9D5E5" stroke="#4F356B" stroke-width="4"></ellipse><ellipse cx="692" cy="760" rx="8" ry="5.5" transform="rotate(6 692 760)" fill="#F9D5E5" stroke="#4F356B" stroke-width="4"></ellipse></g><g id="ollie-pointer-group" class="animate-ollie-pointer"><g id="ollie-pointer" style="opacity:1;transition:opacity 180ms ease"><g transform="rotate(-28 272 475)"><path d="M 259 175
+                 L 285 175
+                 L 291 560
+                 C 291 572, 253 572, 253 560
+                 Z" fill="url(#olliePointerGrad)" stroke="#4F356B" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"></path><path d="M 266 196 L 263 540" stroke="#FFF8EB" stroke-width="4.5" stroke-linecap="round" opacity="0.7"></path><rect x="256" y="182" width="32" height="18" rx="6" fill="#F8D882" stroke="#4F356B" stroke-width="6.5"></rect><circle cx="272" cy="160" r="24" fill="#FFA5C3" stroke="#4F356B" stroke-width="8"></circle><ellipse cx="263" cy="151" rx="8" ry="5" transform="rotate(-30 263 151)" fill="#FFE4EE"></ellipse><circle cx="272" cy="566" r="17" fill="#FFA5C3" stroke="#4F356B" stroke-width="7.5"></circle></g></g><g id="ollie-left-arm-tentacle" style="opacity:1;transition:opacity 180ms ease"><path d="M 392 544
+               C 332 564, 248 574, 206 518
+               C 178 480, 198 426, 242 424
+               C 278 422, 296 456, 278 486
+               C 262 512, 294 522, 326 508
+               C 356 496, 380 486, 405 486 Z" fill="url(#ollieTentacleGrad)" stroke="#4F356B" stroke-width="8.5" stroke-linecap="round" stroke-linejoin="round"></path><path d="M 278 486 C 266 502, 244 494, 246 474" stroke="#4F356B" stroke-width="7" stroke-linecap="round"></path><path d="M 222 454 C 228 438, 250 434, 264 446" stroke="#EFE5FF" stroke-width="6" stroke-linecap="round" opacity="0.75"></path><path d="M 278 480
+               C 302 470, 324 490, 314 514
+               C 306 532, 280 532, 266 516" fill="url(#ollieTentacleGrad)" stroke="#4F356B" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"></path><circle cx="240" cy="526" r="8" fill="#F9D5E5" stroke="#4F356B" stroke-width="4"></circle><circle cx="270" cy="542" r="9" fill="#F9D5E5" stroke="#4F356B" stroke-width="4"></circle></g></g><g id="ollie-textbook-group" class="animate-ollie-book"><g id="ollie-textbook" style="opacity:1;transition:opacity 180ms ease"><g transform="rotate(14 756 540)"><rect x="676" y="436" width="162" height="204" rx="18" fill="#7BB5DC" stroke="#4F356B" stroke-width="8"></rect><path d="M 692 446
+                 L 826 446
+                 C 834 446, 838 452, 838 460
+                 L 838 622
+                 C 838 630, 832 634, 824 634
+                 L 692 634 Z" fill="url(#olliePagesGrad)" stroke="#4F356B" stroke-width="7" stroke-linejoin="round"></path><line x1="818" y1="464" x2="818" y2="616" stroke="#DECBB0" stroke-width="3.5" stroke-linecap="round"></line><line x1="827" y1="470" x2="827" y2="610" stroke="#DECBB0" stroke-width="3" stroke-linecap="round"></line><path d="M 760 626 L 760 662 L 775 650 L 790 662 L 790 626 Z" fill="#FFA6C4" stroke="#4F356B" stroke-width="6.5" stroke-linejoin="round"></path><rect x="662" y="428" width="156" height="198" rx="18" fill="url(#ollieBookCoverGrad)" stroke="#4F356B" stroke-width="8"></rect><path d="M 680 432 L 680 622" stroke="#4F356B" stroke-width="6" stroke-linecap="round" opacity="0.28"></path><path d="M 669 448 L 669 606" stroke="#E9F7FF" stroke-width="5" stroke-linecap="round" opacity="0.7"></path><rect x="702" y="472" width="90" height="90" rx="22" fill="#FFF9EE" stroke="#4F356B" stroke-width="6"></rect><path d="M 726 502
+                 C 726 493, 734 488, 747 488
+                 C 760 488, 769 495, 769 505
+                 C 769 515, 760 522, 747 522
+                 L 739 522
+                 L 729 531
+                 L 731 520
+                 C 728 516, 726 510, 726 502 Z" fill="#FFA9C6" stroke="#4F356B" stroke-width="5" stroke-linejoin="round"></path><line x1="718" y1="544" x2="776" y2="544" stroke="#8EC2E6" stroke-width="5.5" stroke-linecap="round"></line><line x1="726" y1="582" x2="770" y2="582" stroke="#FFF9EE" stroke-width="6" stroke-linecap="round"></line></g></g><g id="ollie-right-arm-tentacle" style="opacity:1;transition:opacity 180ms ease"><path d="M 604 532
+               C 648 564, 718 624, 780 612
+               C 818 604, 840 570, 822 544
+               C 806 522, 774 532, 774 556
+               C 774 574, 742 586, 704 562
+               C 666 538, 636 502, 608 492 Z" fill="url(#ollieTentacleGrad)" stroke="#4F356B" stroke-width="8.5" stroke-linecap="round" stroke-linejoin="round"></path><path d="M 774 556 C 776 572, 792 574, 798 562" stroke="#4F356B" stroke-width="7" stroke-linecap="round"></path><path d="M 786 544 C 798 538, 810 546, 812 558" stroke="#EFE5FF" stroke-width="5" stroke-linecap="round" opacity="0.75"></path><circle cx="722" cy="596" r="8.5" fill="#F9D5E5" stroke="#4F356B" stroke-width="4"></circle><circle cx="754" cy="604" r="8" fill="#F9D5E5" stroke="#4F356B" stroke-width="4"></circle></g></g><g id="ollie-front-tentacles" style="opacity:1;transition:opacity 180ms ease"><path d="M 418 562
+             C 394 636, 344 714, 344 776
+             C 344 834, 396 864, 438 844
+             C 468 830, 472 790, 444 774
+             C 424 762, 404 776, 404 762
+             C 404 734, 418 706, 432 680
+             C 454 640, 478 604, 488 574 Z" fill="url(#ollieTentacleGrad)" stroke="#4F356B" stroke-width="8.5" stroke-linecap="round" stroke-linejoin="round"></path><path d="M 380 818
+             C 396 842, 424 844, 444 824
+             C 428 820, 404 804, 392 782
+             C 378 794, 374 808, 380 818 Z" fill="url(#ollieUndersideGrad)"></path><path d="M 444 774 C 424 764, 408 782, 420 798" stroke="#4F356B" stroke-width="7" stroke-linecap="round"></path><ellipse cx="384" cy="798" rx="11" ry="8" transform="rotate(35 384 798)" fill="#F9D5E5" stroke="#4F356B" stroke-width="4.2"></ellipse><ellipse cx="412" cy="824" rx="11" ry="7.5" transform="rotate(10 412 824)" fill="#F9D5E5" stroke="#4F356B" stroke-width="4.2"></ellipse><ellipse cx="441" cy="816" rx="9" ry="6.5" transform="rotate(-24 441 816)" fill="#F9D5E5" stroke="#4F356B" stroke-width="4.2"></ellipse><path d="M 510 574
+             C 518 626, 534 696, 558 756
+             C 582 818, 628 852, 668 830
+             C 698 814, 696 772, 666 756
+             C 644 744, 624 760, 620 744
+             C 610 716, 596 688, 588 656
+             C 578 618, 578 588, 586 562 Z" fill="url(#ollieTentacleGrad)" stroke="#4F356B" stroke-width="8.5" stroke-linecap="round" stroke-linejoin="round"></path><path d="M 594 796
+             C 610 822, 642 828, 666 810
+             C 646 804, 620 784, 606 756
+             C 590 770, 588 784, 594 796 Z" fill="url(#ollieUndersideGrad)"></path><path d="M 666 756 C 646 746, 628 764, 638 782" stroke="#4F356B" stroke-width="7" stroke-linecap="round"></path><ellipse cx="604" cy="784" rx="11" ry="7.5" transform="rotate(-32 604 784)" fill="#F9D5E5" stroke="#4F356B" stroke-width="4.2"></ellipse><ellipse cx="634" cy="806" rx="10.5" ry="7" transform="rotate(-10 634 806)" fill="#F9D5E5" stroke="#4F356B" stroke-width="4.2"></ellipse><ellipse cx="662" cy="796" rx="8.5" ry="6" transform="rotate(24 662 796)" fill="#F9D5E5" stroke="#4F356B" stroke-width="4.2"></ellipse><path d="M 464 568 C 490 584, 526 584, 552 568" stroke="#4F356B" stroke-width="8.5" stroke-linecap="round"></path></g><g id="ollie-head" style="opacity:1;transition:opacity 180ms ease"><path d="M 518 148
+             C 644 148, 728 242, 722 364
+             C 718 456, 654 548, 514 556
+             C 374 564, 294 484, 292 380
+             C 290 250, 384 148, 518 148 Z" fill="url(#ollieHeadGrad)" stroke="#4F356B" stroke-width="9" stroke-linejoin="round"></path><path d="M 692 270
+             C 718 334, 712 434, 646 496
+             C 590 548, 496 558, 412 538
+             C 510 546, 616 510, 662 432
+             C 694 378, 702 316, 692 270 Z" fill="#8E67D6" opacity="0.32"></path><ellipse cx="438" cy="214" rx="86" ry="40" transform="rotate(-18 438 214)" fill="#F5EEFF" opacity="0.65"></ellipse><ellipse cx="362" cy="264" rx="22" ry="12" transform="rotate(-35 362 264)" fill="#F5EEFF" opacity="0.55"></ellipse><circle cx="628" cy="240" r="14" fill="#A984EA" opacity="0.55"></circle><circle cx="658" cy="272" r="8.5" fill="#A984EA" opacity="0.55"></circle><circle cx="606" cy="212" r="7" fill="#A984EA" opacity="0.48"></circle></g><g id="ollie-face" style="opacity:1;transition:opacity 180ms ease"><g id="ollie-cheeks"><ellipse cx="336" cy="434" rx="34" ry="20" transform="rotate(8 336 434)" fill="#FF9CBE" opacity="0.82"></ellipse><circle cx="327" cy="429" r="4.5" fill="#FFDCE8" opacity="0.85"></circle><circle cx="342" cy="436" r="3" fill="#FFDCE8" opacity="0.8"></circle><ellipse cx="602" cy="438" rx="38" ry="22" transform="rotate(-8 602 438)" fill="#FF9CBE" opacity="0.82"></ellipse><circle cx="592" cy="432" r="5" fill="#FFDCE8" opacity="0.85"></circle><circle cx="609" cy="440" r="3.2" fill="#FFDCE8" opacity="0.8"></circle></g><g id="ollie-eyebrows"><path d="M 364 300 C 380 288, 404 288, 420 298" stroke="#4F356B" stroke-width="8" stroke-linecap="round"></path><path d="M 514 298 C 534 286, 560 286, 578 300" stroke="#4F356B" stroke-width="8" stroke-linecap="round"></path></g><g id="ollie-eyes" class="animate-ollie-blink"><g id="ollie-left-eye-happy"><path d="M 352 380 C 368 350, 412 350, 428 380" stroke="#4F356B" stroke-width="9" stroke-linecap="round"></path><path d="M 355 373 C 344 366, 338 356, 336 348" stroke="#4F356B" stroke-width="6.5" stroke-linecap="round"></path><path d="M 366 362 C 358 352, 354 342, 355 335" stroke="#4F356B" stroke-width="6" stroke-linecap="round"></path></g><g id="ollie-right-eye"><ellipse cx="545" cy="376" rx="49" ry="55" fill="#FFFDFB" stroke="#4F356B" stroke-width="7.5"></ellipse><ellipse cx="541" cy="379" rx="36" ry="42" fill="url(#ollieIrisGrad)"></ellipse><path d="M 516 398 C 528 416, 558 416, 569 398 C 555 407, 530 407, 516 398 Z" fill="#B38DF2" opacity="0.7"></path><ellipse cx="541" cy="378" rx="20" ry="23.5" fill="#1E1033"></ellipse><circle cx="526" cy="359" r="13" fill="#FFFFFF"></circle><circle cx="558" cy="395" r="6" fill="#FFFFFF" opacity="0.92"></circle><circle cx="549" cy="352" r="4" fill="#FFFFFF" opacity="0.85"></circle><path d="M 498 362 C 504 334, 524 321, 546 321 C 570 321, 589 336, 593 369" stroke="#4F356B" stroke-width="8.5" stroke-linecap="round"></path><path d="M 591 356 C 606 349, 615 338, 618 327" stroke="#4F356B" stroke-width="6.5" stroke-linecap="round"></path><path d="M 583 341 C 596 330, 601 319, 600 309" stroke="#4F356B" stroke-width="6" stroke-linecap="round"></path><path d="M 569 329 C 578 318, 580 309, 578 302" stroke="#4F356B" stroke-width="5.5" stroke-linecap="round"></path></g></g><g id="ollie-mouth"><g><path d="M 412 436
+                   C 444 444, 492 444, 522 436
+                   C 530 434, 534 442, 530 454
+                   C 520 488, 492 504, 464 504
+                   C 436 504, 412 486, 405 454
+                   C 402 442, 406 434, 412 436 Z" fill="#6B2547" stroke="#4F356B" stroke-width="7.5" stroke-linejoin="round"></path><path d="M 434 488
+                   C 446 471, 484 471, 496 488
+                   C 484 499, 446 499, 434 488 Z" fill="#FF87AA"></path><ellipse cx="458" cy="484" rx="11" ry="4" fill="#FFB2C9" opacity="0.65"></ellipse><path d="M 424 441
+                   C 448 446, 486 446, 510 441
+                   L 507 453
+                   C 496 458, 482 458, 468 455
+                   C 454 458, 438 458, 427 453 Z" fill="#FFFDF9" stroke="#4F356B" stroke-width="4.5" stroke-linejoin="round"></path><line x1="467" y1="444" x2="467" y2="455" stroke="#4F356B" stroke-width="3.5" stroke-linecap="round" opacity="0.55"></line><path d="M 402 431 C 406 435, 408 438, 411 440" stroke="#4F356B" stroke-width="6" stroke-linecap="round"></path><path d="M 532 431 C 528 435, 526 438, 523 440" stroke="#4F356B" stroke-width="6" stroke-linecap="round"></path></g></g></g><g id="ollie-neck-bow" style="opacity:1;transition:opacity 180ms ease"><g transform="translate(495, 558) rotate(-3)"><path d="M -92 -14 C -36 4, 36 4, 92 -14" stroke="#4F356B" stroke-width="26" stroke-linecap="round"></path><path d="M -92 -14 C -36 4, 36 4, 92 -14" stroke="#FFA9C6" stroke-width="12" stroke-linecap="round"></path><path d="M -14 14
+               C -30 42, -52 72, -56 88
+               C -40 84, -22 86, -10 92
+               C -6 66, -2 38, -2 18 Z" fill="url(#ollieBowGrad)" stroke="#4F356B" stroke-width="7.5" stroke-linejoin="round"></path><path d="M 14 14
+               C 30 42, 52 72, 56 88
+               C 40 84, 22 86, 10 92
+               C 6 66, 2 38, 2 18 Z" fill="url(#ollieBowGrad)" stroke="#4F356B" stroke-width="7.5" stroke-linejoin="round"></path><path d="M -16 -6
+               C -44 -36, -90 -38, -98 -6
+               C -104 18, -80 42, -48 34
+               C -28 28, -16 14, -14 4 Z" fill="url(#ollieBowGrad)" stroke="#4F356B" stroke-width="8" stroke-linejoin="round"></path><path d="M -22 0 C -42 -4, -60 -2, -72 4" stroke="#4F356B" stroke-width="5.5" stroke-linecap="round" opacity="0.65"></path><ellipse cx="-64" cy="-12" rx="16" ry="7" transform="rotate(-16 -64 -12)" fill="#FFE7F0" opacity="0.75"></ellipse><path d="M 16 -6
+               C 44 -36, 90 -38, 98 -6
+               C 104 18, 80 42, 48 34
+               C 28 28, 16 14, 14 4 Z" fill="url(#ollieBowGrad)" stroke="#4F356B" stroke-width="8" stroke-linejoin="round"></path><path d="M 22 0 C 42 -4, 60 -2, 72 4" stroke="#4F356B" stroke-width="5.5" stroke-linecap="round" opacity="0.65"></path><ellipse cx="64" cy="-12" rx="16" ry="7" transform="rotate(16 64 -12)" fill="#FFE7F0" opacity="0.75"></ellipse><rect x="-22" y="-18" width="44" height="42" rx="16" fill="#FFB5CE" stroke="#4F356B" stroke-width="8"></rect><ellipse cx="-6" cy="-7" rx="8" ry="4.5" transform="rotate(-20 -6 -7)" fill="#FFE7F0" opacity="0.8"></ellipse></g></g><style><![CDATA[@keyframes ollie-float {
+  0%, 100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-10px) rotate(0.8deg);
+  }
+}
+
+@keyframes ollie-pointer-wave {
+  0%, 100% {
+    transform: rotate(0deg);
+  }
+  50% {
+    transform: rotate(-7deg);
+  }
+}
+
+@keyframes ollie-book-bob {
+  0%, 100% {
+    transform: rotate(0deg) translateY(0px);
+  }
+  50% {
+    transform: rotate(2.5deg) translateY(-4px);
+  }
+}
+
+@keyframes ollie-blink {
+  0%, 44%, 48%, 100% {
+    transform: scaleY(1);
+  }
+  46% {
+    transform: scaleY(0.08);
+  }
+}
+
+.animate-ollie-float {
+  animation: ollie-float 3.8s ease-in-out infinite;
+}
+
+.animate-ollie-pointer {
+  transform-box: fill-box;
+  transform-origin: 85% 85%;
+  animation: ollie-pointer-wave 2.6s ease-in-out infinite;
+}
+
+.animate-ollie-book {
+  transform-box: fill-box;
+  transform-origin: 20% 50%;
+  animation: ollie-book-bob 3.8s ease-in-out infinite;
+}
+
+.animate-ollie-blink {
+  transform-box: fill-box;
+  transform-origin: center 55%;
+  animation: ollie-blink 4.5s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-ollie-float,
+  .animate-ollie-pointer,
+  .animate-ollie-book,
+  .animate-ollie-blink {
+    animation: none !important;
+  }
+}
+]]></style></svg>

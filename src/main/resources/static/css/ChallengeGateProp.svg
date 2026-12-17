@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" fill="none" class="w-24 h-24" role="img" aria-label="Region final challenge gate"><ellipse cx="80" cy="140" rx="58" ry="10" fill="#4F356B" opacity="0.16"></ellipse><path d="M 46 136 L 46 74 C 46 46, 114 46, 114 74 L 114 136 Z" fill="#BDF3EA" stroke="#4F356B" stroke-width="5"></path><path d="M 60 136 L 60 80 C 60 62, 100 62, 100 80 L 100 136 Z" fill="#FFF9E6" opacity="0.7"></path><path d="M 28 138 L 28 72 C 28 30, 132 30, 132 72 L 132 138 L 112 138 L 112 74 C 112 50, 48 50, 48 74 L 48 138 Z" fill="#EDE4FC" stroke="#4F356B" stroke-width="5.5" stroke-linejoin="round"></path><circle cx="80" cy="34" r="13" fill="#FFE59A" stroke="#4F356B" stroke-width="5"></circle><circle cx="76" cy="30" r="4" fill="#FFFFFF"></circle><style><![CDATA[@keyframes ollie-float {
+  0%, 100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-10px) rotate(0.8deg);
+  }
+}
+
+@keyframes ollie-pointer-wave {
+  0%, 100% {
+    transform: rotate(0deg);
+  }
+  50% {
+    transform: rotate(-7deg);
+  }
+}
+
+@keyframes ollie-book-bob {
+  0%, 100% {
+    transform: rotate(0deg) translateY(0px);
+  }
+  50% {
+    transform: rotate(2.5deg) translateY(-4px);
+  }
+}
+
+@keyframes ollie-blink {
+  0%, 44%, 48%, 100% {
+    transform: scaleY(1);
+  }
+  46% {
+    transform: scaleY(0.08);
+  }
+}
+
+.animate-ollie-float {
+  animation: ollie-float 3.8s ease-in-out infinite;
+}
+
+.animate-ollie-pointer {
+  transform-box: fill-box;
+  transform-origin: 85% 85%;
+  animation: ollie-pointer-wave 2.6s ease-in-out infinite;
+}
+
+.animate-ollie-book {
+  transform-box: fill-box;
+  transform-origin: 20% 50%;
+  animation: ollie-book-bob 3.8s ease-in-out infinite;
+}
+
+.animate-ollie-blink {
+  transform-box: fill-box;
+  transform-origin: center 55%;
+  animation: ollie-blink 4.5s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-ollie-float,
+  .animate-ollie-pointer,
+  .animate-ollie-book,
+  .animate-ollie-blink {
+    animation: none !important;
+  }
+}
+]]></style></svg>

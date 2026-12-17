@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="kk" xmlns:th="http://www.thymeleaf.org" xmlns:sec="http://www.thymeleaf.org/extras/spring-security">
+<head th:replace="~{layout :: head('Сұрақтарды басқару')}"><title>Сұрақтарды басқару</title></head>
+<body>
+<header th:replace="~{layout :: nav}"></header>
+<main class="wrap">
+    <section class="section-head row"><h1>Сұрақтарды басқару</h1><a class="button primary" th:href="@{/admin/questions/new}">+ Сұрақ қосу</a></section>
+    <p class="notice" th:if="${notice}" th:text="${notice}"></p>
+    <p class="notice" th:if="${#lists.isEmpty(questions)}">Сұрақтар әлі қосылмаған.</p>
+    <div class="card table-wrap" th:unless="${#lists.isEmpty(questions)}">
+        <table><thead><tr><th>Сұрақ</th><th>Тест</th><th>Жауап</th><th>Әрекеттер</th></tr></thead>
+            <tbody><tr th:each="q : ${questions}">
+                <td th:text="${q.questionText}"></td>
+                <td th:text="${q.category == 'java' ? 'Java негіздері' : 'Spring және веб'}"></td>
+                <td th:text="${q.correctAnswer}"></td>
+                <td><div class="actions">
+                    <a th:href="@{/admin/questions/{id}/edit(id=${q.id})}">Өзгерту</a>
+                    <form th:action="@{/admin/questions/{id}/delete(id=${q.id})}" method="post" data-confirm="Сұрақты жоюды растайсыз ба?">
+                        <button class="link danger" type="submit">Жою</button>
+                    </form>
+                </div></td>
+            </tr></tbody>
+        </table>
+    </div>
+</main>
+<footer th:replace="~{layout :: footer}"></footer>
+</body>
+</html>

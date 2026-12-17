@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="kk" xmlns:th="http://www.thymeleaf.org" xmlns:sec="http://www.thymeleaf.org/extras/spring-security">
+<head th:replace="~{layout :: head('Басты бет')}"><title>Басты бет</title></head>
+<body>
+<header th:replace="~{layout :: nav}"></header>
+<main class="wrap">
+    <section class="hero">
+        <div>
+            <p class="eyebrow">ОНЛАЙН ТЕСТІЛЕУ</p>
+            <h1>Java бойынша<br> біліміңізді тексеріңіз</h1>
+            <p class="lead">Java негіздері мен Spring веб-бағдарламалауы бойынша тест тапсырып, нәтижелеріңізді жеке кабинеттен көріңіз.</p>
+            <div class="actions">
+                <a class="button primary" th:href="@{/quizzes}">Тесттерді ашу <span aria-hidden="true">→</span></a>
+                <a class="button subtle" sec:authorize="isAnonymous()" th:href="@{/register}">Тіркелу</a>
+            </div>
+        </div>
+        <aside class="hero-panel">
+            <div class="panel-heading"><span class="symbol" aria-hidden="true">✓</span><strong>Тест тапсыру реті</strong></div>
+            <ol class="steps">
+                <li>Тақырыпты таңдаңыз</li>
+                <li>Жауаптарды белгілеңіз</li>
+                <li>Ұпайыңызды көріңіз</li>
+            </ol>
+        </aside>
+    </section>
+</main>
+<footer th:replace="~{layout :: footer}"></footer>
+</body>
+</html>

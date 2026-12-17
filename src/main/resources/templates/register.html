@@ -1,0 +1,24 @@
+<!doctype html>
+<html th:lang="${#locale.language}" xmlns:th="http://www.thymeleaf.org" xmlns:sec="http://www.thymeleaf.org/extras/spring-security">
+<head th:replace="~{layout :: head('Ollingo')}"><title>[[#{reg}]]</title></head>
+<body>
+<header th:replace="~{layout :: nav}"></header>
+<main class="wrap">
+    <section class="card narrow">
+        <h1>[[#{reg}]]</h1>
+        <form class="stack" th:action="@{/register}" th:object="${registration}" method="post">
+            <label>[[#{name}]]<input th:field="*{username}" autocomplete="nickname" maxlength="100" required></label>
+            <p class="error" th:errors="*{username}"></p>
+            <label>[[#{email}]]<input th:field="*{email}" type="email" autocomplete="email" maxlength="150" required></label>
+            <p class="error" th:errors="*{email}"></p>
+            <label>[[#{pass}]]<input name="password" type="password" autocomplete="new-password" minlength="8" required></label>
+            <small>[[#{hint}]]</small>
+            <p class="error" th:errors="*{password}"></p>
+            <button class="button primary" type="submit">[[#{reg}]]</button>
+        </form>
+        <p><a th:href="@{/login}">[[#{login}]]</a></p>
+    </section>
+</main>
+<footer th:replace="~{layout :: footer}"></footer>
+</body>
+</html>

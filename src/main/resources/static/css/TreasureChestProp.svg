@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" fill="none" class="w-24 h-24" role="img" aria-label="Closed treasure chest"><defs><linearGradient id="chestWood" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#F8D2A6"></stop><stop offset="100%" stop-color="#DFA56C"></stop></linearGradient><linearGradient id="chestGold" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#FFF0B8"></stop><stop offset="100%" stop-color="#F0BE64"></stop></linearGradient></defs><ellipse cx="80" cy="134" rx="52" ry="10" fill="#4F356B" opacity="0.16"></ellipse><g><path d="M 26 78 C 26 42, 134 42, 134 78 Z" fill="url(#chestWood)" stroke="#4F356B" stroke-width="5.5" stroke-linejoin="round"></path><path d="M 46 53 L 46 78" stroke="#F0BE64" stroke-width="10"></path><path d="M 114 53 L 114 78" stroke="#F0BE64" stroke-width="10"></path><path d="M 26 78 C 26 42, 134 42, 134 78 Z" stroke="#4F356B" stroke-width="5.5" stroke-linejoin="round"></path></g><rect x="26" y="76" width="108" height="54" rx="14" fill="url(#chestWood)" stroke="#4F356B" stroke-width="5.5"></rect><rect x="40" y="76" width="12" height="54" fill="url(#chestGold)" stroke="#4F356B" stroke-width="4.5"></rect><rect x="108" y="76" width="12" height="54" fill="url(#chestGold)" stroke="#4F356B" stroke-width="4.5"></rect><rect x="66" y="68" width="28" height="24" rx="8" fill="url(#chestGold)" stroke="#4F356B" stroke-width="4.5"></rect><circle cx="80" cy="80" r="6" fill="#FFB5CE" stroke="#4F356B" stroke-width="3.5"></circle><style><![CDATA[@keyframes ollie-float {
+  0%, 100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-10px) rotate(0.8deg);
+  }
+}
+
+@keyframes ollie-pointer-wave {
+  0%, 100% {
+    transform: rotate(0deg);
+  }
+  50% {
+    transform: rotate(-7deg);
+  }
+}
+
+@keyframes ollie-book-bob {
+  0%, 100% {
+    transform: rotate(0deg) translateY(0px);
+  }
+  50% {
+    transform: rotate(2.5deg) translateY(-4px);
+  }
+}
+
+@keyframes ollie-blink {
+  0%, 44%, 48%, 100% {
+    transform: scaleY(1);
+  }
+  46% {
+    transform: scaleY(0.08);
+  }
+}
+
+.animate-ollie-float {
+  animation: ollie-float 3.8s ease-in-out infinite;
+}
+
+.animate-ollie-pointer {
+  transform-box: fill-box;
+  transform-origin: 85% 85%;
+  animation: ollie-pointer-wave 2.6s ease-in-out infinite;
+}
+
+.animate-ollie-book {
+  transform-box: fill-box;
+  transform-origin: 20% 50%;
+  animation: ollie-book-bob 3.8s ease-in-out infinite;
+}
+
+.animate-ollie-blink {
+  transform-box: fill-box;
+  transform-origin: center 55%;
+  animation: ollie-blink 4.5s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-ollie-float,
+  .animate-ollie-pointer,
+  .animate-ollie-book,
+  .animate-ollie-blink {
+    animation: none !important;
+  }
+}
+]]></style></svg>

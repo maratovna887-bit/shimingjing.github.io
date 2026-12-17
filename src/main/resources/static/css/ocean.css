@@ -1,0 +1,23 @@
+:root{--ink:#132960;--accent:#5539b9;--mint:#e5f8ff;--line:#cddffa}
+body{background:radial-gradient(ellipse at 30% 0,#eaffff,transparent 60%),linear-gradient(#83e4f3,#3ab5db 65%,#255cb6) fixed}
+.top,.stats,.card,.reef,.splash{background:#fffffff2;border:2px solid white;box-shadow:0 8px 0 #16488b24;border-radius:28px}
+.top{border-radius:0}.brand{color:#5032ae;font-weight:950}.nav,.links,.stats,.goods{display:flex;align-items:center;flex-wrap:wrap;gap:16px}
+.stats,.nav{justify-content:space-between}.stats{padding:18px 28px;margin-bottom:28px}
+.splash{display:grid;grid-template-columns:1fr 1fr;align-items:center;padding:6%;background:linear-gradient(130deg,#fff,#ddffff99),url(BubbleClusterProp.svg) right center/55% no-repeat}
+.splash img{width:100%;filter:drop-shadow(0 22px 16px #26529b38)}
+.splash h1{font-size:clamp(48px,7vw,100px);line-height:.97;letter-spacing:-.06em;margin:20px 0;color:#43229a}
+.splash p,.prompt{font-size:1.25rem}.splash b,small{letter-spacing:.12em;color:#21649b}
+.button.primary,.active{background:#6143d4;color:white;border-radius:18px;box-shadow:0 5px #392b91}
+.sea{display:grid;grid-template-columns:1fr 1.2fr;align-items:start;gap:4%}
+.lesson{position:sticky;top:16px;min-width:0;padding:30px}
+.buddy{float:right;width:32%}.stack{clear:both}.option{font:inherit;font-weight:700;color:#372981;background:#f6f4ff;border:2px solid #d2cafa;border-radius:18px;padding:14px;box-shadow:0 4px #cbc1fb;cursor:pointer}
+.option:hover,.reef a[href]:hover{background:#ffe691;color:#232659;transform:translateY(-2px)}
+audio{width:100%}summary{cursor:pointer;font-weight:bold;margin-top:26px}
+.path{text-align:center;background:linear-gradient(white 55%,transparent 0) center/5px 24px repeat-y}
+.path h2{background:#163d86;color:white;border-radius:32px;padding:10px}
+.reef{width:78%;padding:16px;margin:24px 0}.reef:nth-child(odd){margin-left:auto}
+.reef a{display:inline-grid;place-items:center;margin:8px 5px 0;width:54px;height:54px;border:2px solid #bce0fa;border-radius:50%;font-weight:bold}.closed{background:#d7efff}
+.room{display:flex;align-items:end;background:linear-gradient(#a2eefb,#4694da 86%,#ffdfac 86%);border-radius:22px;padding:3%}.room img{width:16%}.room img:first-child{width:35%}
+.goods button{flex:1;min-width:120px}.goods img{width:100%;height:105px;display:block}
+#home{margin-top:40px;scroll-margin:12px}
+@media(max-width:800px){.sea,.splash{display:flex;flex-direction:column;gap:22px}.lesson{position:static;width:100%}.path{width:100%}.splash img{max-width:310px}.links{gap:10px}.wrap{width:94%}.reef{width:90%}.stats{gap:10px}main{padding-top:20px}.nav{height:auto;padding-block:14px}}

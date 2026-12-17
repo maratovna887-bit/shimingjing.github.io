@@ -1,0 +1,6 @@
+<!doctype html><html th:lang="${#locale.language}" xmlns:sec="http://www.thymeleaf.org/extras/spring-security">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Ollingo · Dive into English!</title><link rel="stylesheet" href="/css/voyage.css"></head>
+<body class="landing"><header><a class="brand" href="/"><img src="/css/wink.svg" alt="">Ollingo</a>
+<div class="row"><a href="?locale=kk">Қазақша</a><a href="?locale=ru">Русский</a><a href="?locale=en">English</a></div>
+<a href="/login" sec:authorize="isAnonymous()">[[#{login}]] →</a></header>
+<main><section class="hero" style="--art:url(/css/reef0.svg)"><div><small>OLLINGO</small><h1>Dive into<br>English!</h1><p>[[#{intro}]]</p><a class="cta" sec:authorize="isAnonymous()" href="/register">[[#{start}]] →</a><a class="cta" sec:authorize="isAuthenticated()" href="/dashboard">[[#{map}]] →</a></div><img src="/css/cheerful.svg" alt="Ollie" class="ollie"><img class="bubbles" src="/css/BubbleClusterProp.svg" alt=""></section></main></body></html>

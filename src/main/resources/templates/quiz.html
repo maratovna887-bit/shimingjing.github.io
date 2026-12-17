@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="kk" xmlns:th="http://www.thymeleaf.org" xmlns:sec="http://www.thymeleaf.org/extras/spring-security">
+<head th:replace="~{layout :: head('Тест тапсыру')}"><title>Тест тапсыру</title></head>
+<body>
+<header th:replace="~{layout :: nav}"></header>
+<main class="wrap">
+    <section class="section-head"><a th:href="@{/quizzes}">← Тесттер</a><h1 th:text="${quiz.title}">Тест</h1></section>
+    <p class="notice" th:if="${#lists.isEmpty(questions)}">Бұл тестке сұрақтар әлі қосылмаған.</p>
+    <form class="quiz-layout" th:unless="${#lists.isEmpty(questions)}" th:action="@{/quiz/{key}(key=${quiz.key})}" method="post" data-quiz>
+        <input type="hidden" name="token" th:value="${token}">
+        <div class="stack">
+            <fieldset class="card question" th:each="q, status : ${questions}">
+                <legend th:text="${status.count + '. ' + q.questionText}"></legend>
+            <label class="choice"><input type="radio" th:name="${'q' + q.id}" value="A">
+                <span class="letter">A</span><span th:text="${q.optionA}"></span></label>
+            <label class="choice"><input type="radio" th:name="${'q' + q.id}" value="B">
+                <span class="letter">B</span><span th:text="${q.optionB}"></span></label>
+            <label class="choice"><input type="radio" th:name="${'q' + q.id}" value="C">
+                <span class="letter">C</span><span th:text="${q.optionC}"></span></label>
+            <label class="choice"><input type="radio" th:name="${'q' + q.id}" value="D">
+                <span class="letter">D</span><span th:text="${q.optionD}"></span></label>
+            </fieldset>
+        </div>
+        <aside class="card progress-card">
+            <h2>Тест барысы</h2>
+            <div class="quiz-progress" hidden>
+                <p data-count aria-live="polite"></p>
+                <progress aria-label="Белгіленген жауап саны" value="0" th:max="${#lists.size(questions)}"></progress>
+            </div>
+            <p class="muted">Жауапсыз сұрақтар ұпай қоспайды.</p>
+            <button type="submit" class="button primary">Тестті аяқтау</button>
+        </aside>
+    </form>
+</main>
+<footer th:replace="~{layout :: footer}"></footer>
+</body>
+</html>

@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="kk" xmlns:th="http://www.thymeleaf.org" xmlns:sec="http://www.thymeleaf.org/extras/spring-security">
+<head th:replace="~{layout :: head('Нәтижелер тарихы')}"><title>Нәтижелер тарихы</title></head>
+<body>
+<header th:replace="~{layout :: nav}"></header>
+<main class="wrap">
+    <section class="section-head"><h1>Нәтижелер тарихы</h1></section>
+    <section class="card" th:if="${#lists.isEmpty(results)}"><p>Тест нәтижелері әлі жоқ.</p><a class="button primary" th:href="@{/quizzes}">Тесттерді ашу</a></section>
+    <div class="card table-wrap" th:unless="${#lists.isEmpty(results)}">
+        <table><thead><tr><th>Тест</th><th>Ұпай</th><th>Пайыз</th><th>Аяқталған уақыт (UTC)</th></tr></thead>
+            <tbody><tr th:each="item : ${results}">
+                <td><a th:href="@{/results/{id}(id=${item.id})}" th:text="${item.quizTitle}"></a></td>
+                <td th:text="${item.score + ' / ' + item.totalQuestions}"></td>
+                <td th:text="${item.percent + '%'}"></td>
+                <td th:text="${#temporals.format(item.completedAt, 'dd.MM.yyyy HH:mm', 'UTC')}"></td>
+            </tr></tbody>
+        </table>
+    </div>
+</main>
+<footer th:replace="~{layout :: footer}"></footer>
+</body>
+</html>

@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none" class="w-16 h-16" role="img" aria-label="Luminous pearl reward"><defs><radialGradient id="pearlOrb" cx="35%" cy="30%" r="70%"><stop offset="0%" stop-color="#FFFFFF"></stop><stop offset="52%" stop-color="#FFEBF4"></stop><stop offset="100%" stop-color="#D7C4F8"></stop></radialGradient></defs><path d="M 18 74 C 18 50, 102 50, 102 74 C 102 96, 82 104, 60 104 C 38 104, 18 96, 18 74 Z" fill="#FFC7DA" stroke="#4F356B" stroke-width="5" stroke-linejoin="round"></path><path d="M 38 66 L 44 96 M 60 62 L 60 98 M 82 66 L 76 96" stroke="#4F356B" stroke-width="3.5" stroke-linecap="round" opacity="0.35"></path><circle cx="60" cy="54" r="26" fill="url(#pearlOrb)" stroke="#4F356B" stroke-width="5"></circle><ellipse cx="50" cy="43" rx="8" ry="5" transform="rotate(-25 50 43)" fill="#FFFFFF"></ellipse><circle cx="71" cy="63" r="3.5" fill="#FFFFFF" opacity="0.8"></circle><style><![CDATA[@keyframes ollie-float {
+  0%, 100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-10px) rotate(0.8deg);
+  }
+}
+
+@keyframes ollie-pointer-wave {
+  0%, 100% {
+    transform: rotate(0deg);
+  }
+  50% {
+    transform: rotate(-7deg);
+  }
+}
+
+@keyframes ollie-book-bob {
+  0%, 100% {
+    transform: rotate(0deg) translateY(0px);
+  }
+  50% {
+    transform: rotate(2.5deg) translateY(-4px);
+  }
+}
+
+@keyframes ollie-blink {
+  0%, 44%, 48%, 100% {
+    transform: scaleY(1);
+  }
+  46% {
+    transform: scaleY(0.08);
+  }
+}
+
+.animate-ollie-float {
+  animation: ollie-float 3.8s ease-in-out infinite;
+}
+
+.animate-ollie-pointer {
+  transform-box: fill-box;
+  transform-origin: 85% 85%;
+  animation: ollie-pointer-wave 2.6s ease-in-out infinite;
+}
+
+.animate-ollie-book {
+  transform-box: fill-box;
+  transform-origin: 20% 50%;
+  animation: ollie-book-bob 3.8s ease-in-out infinite;
+}
+
+.animate-ollie-blink {
+  transform-box: fill-box;
+  transform-origin: center 55%;
+  animation: ollie-blink 4.5s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-ollie-float,
+  .animate-ollie-pointer,
+  .animate-ollie-book,
+  .animate-ollie-blink {
+    animation: none !important;
+  }
+}
+]]></style></svg>

@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 140" fill="none" class="w-20 h-24" role="img" aria-label="Bioluminescent underwater plant"><path d="M 60 124 C 54 92, 38 74, 34 44" stroke="#4F356B" stroke-width="5.5" stroke-linecap="round"></path><path d="M 60 124 C 60 88, 62 64, 60 28" stroke="#4F356B" stroke-width="5.5" stroke-linecap="round"></path><path d="M 60 124 C 70 94, 84 76, 90 48" stroke="#4F356B" stroke-width="5.5" stroke-linecap="round"></path><circle cx="34" cy="40" r="11" fill="#A5F0DF" stroke="#4F356B" stroke-width="4.5"></circle><circle cx="60" cy="26" r="13" fill="#FFD3E6" stroke="#4F356B" stroke-width="4.5"></circle><circle cx="90" cy="44" r="11" fill="#CBE7FF" stroke="#4F356B" stroke-width="4.5"></circle><circle cx="57" cy="22" r="4" fill="#FFFFFF"></circle><style><![CDATA[@keyframes ollie-float {
+  0%, 100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-10px) rotate(0.8deg);
+  }
+}
+
+@keyframes ollie-pointer-wave {
+  0%, 100% {
+    transform: rotate(0deg);
+  }
+  50% {
+    transform: rotate(-7deg);
+  }
+}
+
+@keyframes ollie-book-bob {
+  0%, 100% {
+    transform: rotate(0deg) translateY(0px);
+  }
+  50% {
+    transform: rotate(2.5deg) translateY(-4px);
+  }
+}
+
+@keyframes ollie-blink {
+  0%, 44%, 48%, 100% {
+    transform: scaleY(1);
+  }
+  46% {
+    transform: scaleY(0.08);
+  }
+}
+
+.animate-ollie-float {
+  animation: ollie-float 3.8s ease-in-out infinite;
+}
+
+.animate-ollie-pointer {
+  transform-box: fill-box;
+  transform-origin: 85% 85%;
+  animation: ollie-pointer-wave 2.6s ease-in-out infinite;
+}
+
+.animate-ollie-book {
+  transform-box: fill-box;
+  transform-origin: 20% 50%;
+  animation: ollie-book-bob 3.8s ease-in-out infinite;
+}
+
+.animate-ollie-blink {
+  transform-box: fill-box;
+  transform-origin: center 55%;
+  animation: ollie-blink 4.5s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-ollie-float,
+  .animate-ollie-pointer,
+  .animate-ollie-book,
+  .animate-ollie-blink {
+    animation: none !important;
+  }
+}
+]]></style></svg>

@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="kk" xmlns:th="http://www.thymeleaf.org" xmlns:sec="http://www.thymeleaf.org/extras/spring-security">
+<head th:replace="~{layout :: head('Сұрақ нысаны')}"><title>Сұрақ нысаны</title></head>
+<body>
+<header th:replace="~{layout :: nav}"></header>
+<main class="wrap">
+    <section class="card narrow">
+        <a th:href="@{/admin/questions}">← Сұрақтар тізімі</a>
+        <h1 th:text="${questionId == null ? 'Сұрақ қосу' : 'Сұрақты өзгерту'}"></h1>
+        <form class="stack" method="post" th:action="${questionId == null} ? @{/admin/questions} : @{/admin/questions/{id}(id=${questionId})}" th:object="${questionForm}">
+            <label>Тест<select th:field="*{category}">
+                <option th:each="quiz : ${quizzes}" th:value="${quiz.key}" th:text="${quiz.title}"></option>
+            </select></label>
+            <p class="error" th:errors="*{category}"></p>
+            <label>Сұрақ мәтіні<textarea th:field="*{questionText}" rows="3" maxlength="500" required></textarea></label>
+            <p class="error" th:errors="*{questionText}"></p>
+            <label>A нұсқасы<input th:field="*{optionA}" maxlength="255" required></label>
+            <p class="error" th:errors="*{optionA}"></p>
+            <label>B нұсқасы<input th:field="*{optionB}" maxlength="255" required></label>
+            <p class="error" th:errors="*{optionB}"></p>
+            <label>C нұсқасы<input th:field="*{optionC}" maxlength="255" required></label>
+            <p class="error" th:errors="*{optionC}"></p>
+            <label>D нұсқасы<input th:field="*{optionD}" maxlength="255" required></label>
+            <p class="error" th:errors="*{optionD}"></p>
+            <label>Дұрыс жауап<select th:field="*{correctAnswer}">
+                <option value="A">A</option><option value="B">B</option><option value="C">C</option><option value="D">D</option>
+            </select></label>
+            <p class="error" th:errors="*{correctAnswer}"></p>
+            <button type="submit" class="button primary">Сақтау</button>
+        </form>
+    </section>
+</main>
+<footer th:replace="~{layout :: footer}"></footer>
+</body>
+</html>

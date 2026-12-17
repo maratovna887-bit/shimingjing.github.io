@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="kk" xmlns:th="http://www.thymeleaf.org" xmlns:sec="http://www.thymeleaf.org/extras/spring-security">
+<head th:replace="~{layout :: head('Қате')}"><title>Қате</title></head>
+<body>
+<header th:replace="~{layout :: nav}"></header>
+<main class="wrap">
+    <section class="card narrow">
+        <h1 th:switch="${status}"><span th:case="403">Кіруге рұқсат жоқ</span><span th:case="404">Бет табылмады</span><span th:case="*">Сұранысты орындау мүмкін болмады</span></h1>
+        <a class="button primary" th:href="@{/}">Басты бетке қайту</a>
+    </section>
+</main>
+<footer th:replace="~{layout :: footer}"></footer>
+</body>
+</html>

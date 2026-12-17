@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="kk" xmlns:th="http://www.thymeleaf.org" xmlns:sec="http://www.thymeleaf.org/extras/spring-security">
+<head th:replace="~{layout :: head('Тест нәтижесі')}"><title>Тест нәтижесі</title></head>
+<body>
+<header th:replace="~{layout :: nav}"></header>
+<main class="wrap">
+    <section class="card result-card">
+        <a th:href="@{/results}">← Нәтижелер тарихы</a>
+        <h1>Тест нәтижесі</h1>
+        <p class="lead" th:text="${result.quizTitle}"></p>
+        <div class="score" th:text="${result.percent + '%'}">0%</div>
+        <dl class="metrics">
+            <div><dt>Барлық сұрақ</dt><dd th:text="${result.totalQuestions}"></dd></div>
+            <div><dt>Дұрыс жауап</dt><dd th:text="${result.score}"></dd></div>
+            <div><dt>Қате немесе жауапсыз</dt><dd th:text="${result.incorrect}"></dd></div>
+        </dl>
+        <a class="button primary" th:href="@{/quizzes}">Тесттер тізімі</a>
+    </section>
+</main>
+<footer th:replace="~{layout :: footer}"></footer>
+</body>
+</html>

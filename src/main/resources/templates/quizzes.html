@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="kk" xmlns:th="http://www.thymeleaf.org" xmlns:sec="http://www.thymeleaf.org/extras/spring-security">
+<head th:replace="~{layout :: head('Тесттер')}"><title>Тесттер</title></head>
+<body>
+<header th:replace="~{layout :: nav}"></header>
+<main class="wrap">
+    <section class="section-head"><h1>Тесттер</h1><p class="lead">Тест тапсыру үшін тақырыпты таңдаңыз.</p></section>
+    <p class="notice" th:if="${notice}" th:text="${notice}"></p>
+    <div class="grid">
+        <article class="card quiz-card" th:each="card : ${cards}">
+            <span class="symbol" aria-hidden="true" th:text="${card.quiz.icon}"></span>
+            <h2 th:text="${card.quiz.title}"></h2>
+            <p th:text="${card.quiz.description}"></p>
+            <div class="actions">
+                <a class="button primary" th:if="${card.count > 0}" th:href="@{/quiz/{key}(key=${card.quiz.key})}">Тестті бастау</a>
+                <span class="muted" th:text="${card.count == 0 ? 'Сұрақтар әлі қосылмаған' : card.count + ' сұрақ'}"></span>
+            </div>
+        </article>
+    </div>
+</main>
+<footer th:replace="~{layout :: footer}"></footer>
+</body>
+</html>

@@ -1,0 +1,36 @@
+<!doctype html><html th:lang="${#locale.language}" xmlns:sec="http://www.thymeleaf.org/extras/spring-security">
+<head th:replace="~{layout :: head('Ollingo')}"></head>
+<body><header th:replace="~{layout :: nav}"></header>
+<main class="wrap"><div class="stats"><strong>🫧 [[${d.step}]] / 30</strong> <b>⚡ [[${d.xp}]] XP</b> <b>🦪 [[${d.pearls}]]</b> 🔥 [[${d.streak}]] · [[#{errors}]] [[${d.mistakes}]] <a href="#home">[[#{home}]] ↓</a></div>
+<div class="sea">
+<section class="card lesson" id="lesson">
+<img class="buddy" th:src="${status=='good'?'/css/praise.svg':(status=='retry'?'/css/curious.svg':'/css/cheerful.svg')}" alt="Ollie">
+<small>INTERMEDIATE · [[${i%3+1}]] / 3</small>
+<h2>[[${unit.name}]]</h2>
+<b th:if="${status}" th:text="${#messages.msg(status)}"></b>
+<h3 th:if="${d.step==30}" th:text="#{done}"></h3>
+<form class="stack" method="post" th:action="@{/answer}" th:with="task=${unit.tasks()[i%3]}">
+<input type="hidden" name="step" th:value="${i}">
+<strong th:text="${i%3==1}?#{write}:#{choose}"></strong>
+<div class="prompt" lang="en">[[${task.prompt()}]]</div>
+<input th:if="${i%3==1}" name="response" required autocomplete="off" th:aria-label="#{write}">
+<button class="option" th:if="${i%3!=1}" th:each="opt:${task.options()}" name="response" th:value="${opt}" th:text="${opt}"></button>
+<button th:if="${i%3==1}" class="button primary" th:text="#{check}"></button>
+</form>
+<details><summary>🎧 [[#{listen}]]</summary>
+<div th:each="n:${#numbers.sequence(7,8)}">Ex. [[${n}]]<audio controls preload="none" th:src="${track+n+'.mp3'}"></audio></div></details>
+<p>[[${daily?'✅':'○'}]] [[#{daily}]] · 100 XP</p>
+<b th:if="${d.step>=3}">🏅 [[#{badge}]]</b>
+</section>
+<section class="path"><h2>[[#{map}]]</h2>
+<div th:each="u,s:${route}" class="reef" th:classappend="${s.index*3>d.step?'closed':''}">
+<strong>[[${s.count}]] · [[${u.name}]]</strong>
+<div><a th:each="n:${#numbers.sequence(0,2)}" th:with="k=${s.index*3+n}" th:href="${k<=d.step}?@{/ocean(at=${k})}+'#lesson':null" th:classappend="${k==i?'active':''}" th:text="${k<d.step?'⭐':(k>d.step?'🔒':(n==2?'Boss':'▶'))}"></a></div></div></section></div>
+<section id="home" class="card"><h2>[[#{home}]] · 🦪 [[${d.pearls}]]</h2>
+<div class="room"><img src="/css/wink.svg" alt="Ollie">
+<img th:each="prop,s:${decor}" th:if="${d.visible(s.index)}" th:src="${'/css/'+prop+'.svg'}"></div>
+<h3>[[#{shop}]]</h3><b th:if="${shopStatus}" th:text="${#messages.msg(shopStatus)}"></b>
+<form class="goods" method="post" th:action="@{/decorate}">
+<button class="option" th:each="prop,s:${decor}" name="item" th:value="${s.index}">
+<img th:src="${'/css/'+prop+'.svg'}"><span th:text="${!d.has(s.index)}?#{buy}+' · '+${40*s.count}+' 🦪':(${d.visible(s.index)}?#{take}:#{put})"></span></button>
+</form></section></main></body></html>

@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none" class="w-16 h-16" role="img" aria-label="Cute round pufferfish"><path d="M 24 60 L 12 50 L 14 70 Z" fill="#FFE29E" stroke="#4F356B" stroke-width="4.5" stroke-linejoin="round"></path><circle cx="62" cy="60" r="32" fill="#FFF0C4" stroke="#4F356B" stroke-width="5"></circle><path d="M 38 72 C 48 86, 76 86, 86 72 C 76 92, 48 92, 38 72 Z" fill="#FFFFFF" opacity="0.7"></path><circle cx="54" cy="54" r="4" fill="#4F356B"></circle><circle cx="76" cy="54" r="4" fill="#4F356B"></circle><ellipse cx="46" cy="63" rx="5" ry="3" fill="#FFA6C4" opacity="0.8"></ellipse><ellipse cx="82" cy="63" rx="5" ry="3" fill="#FFA6C4" opacity="0.8"></ellipse><circle cx="65" cy="65" r="4" fill="#FFA6C4" stroke="#4F356B" stroke-width="3.5"></circle><style><![CDATA[@keyframes ollie-float {
+  0%, 100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-10px) rotate(0.8deg);
+  }
+}
+
+@keyframes ollie-pointer-wave {
+  0%, 100% {
+    transform: rotate(0deg);
+  }
+  50% {
+    transform: rotate(-7deg);
+  }
+}
+
+@keyframes ollie-book-bob {
+  0%, 100% {
+    transform: rotate(0deg) translateY(0px);
+  }
+  50% {
+    transform: rotate(2.5deg) translateY(-4px);
+  }
+}
+
+@keyframes ollie-blink {
+  0%, 44%, 48%, 100% {
+    transform: scaleY(1);
+  }
+  46% {
+    transform: scaleY(0.08);
+  }
+}
+
+.animate-ollie-float {
+  animation: ollie-float 3.8s ease-in-out infinite;
+}
+
+.animate-ollie-pointer {
+  transform-box: fill-box;
+  transform-origin: 85% 85%;
+  animation: ollie-pointer-wave 2.6s ease-in-out infinite;
+}
+
+.animate-ollie-book {
+  transform-box: fill-box;
+  transform-origin: 20% 50%;
+  animation: ollie-book-bob 3.8s ease-in-out infinite;
+}
+
+.animate-ollie-blink {
+  transform-box: fill-box;
+  transform-origin: center 55%;
+  animation: ollie-blink 4.5s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-ollie-float,
+  .animate-ollie-pointer,
+  .animate-ollie-book,
+  .animate-ollie-blink {
+    animation: none !important;
+  }
+}
+]]></style></svg>

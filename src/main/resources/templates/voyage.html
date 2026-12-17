@@ -1,0 +1,11 @@
+<!doctype html>
+<html th:lang="${state.f.lang}">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ollingo · Dive into English!</title>
+<link rel="stylesheet" href="/css/voyage.css">
+<meta name="csrf" th:content="${_csrf.token}">
+</head><body>
+<div id="app"></div>
+<script th:inline="javascript">const state = [[${state}]];</script>
+<script src="/js/voyage.js"></script>
+</body></html>
